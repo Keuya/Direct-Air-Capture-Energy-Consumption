@@ -39,6 +39,14 @@ a coal grid: liquid solvent −0.57 (it emits more than it captures).*
    constraint on scaling is not sorbent chemistry, it is the pipeline of cheap
    low-carbon energy — the same pipeline grids, green hydrogen and industry want.
 
+## Update, December 2026
+
+Knowledge refresh. The model is unchanged; the full note with sources and caveats is in [docs/knowledge_update_2026-12.md](docs/knowledge_update_2026-12.md).
+
+- Climeworks reported Mammoth removed 675 tonnes in the first half of 2026, against a design of up to 36,000 tonnes a year. Real plants are running far below nameplate, so the per-tonne energy results here are a best case.
+- Climeworks says operating cost per tonne fell by more than half in 18 months. No cost per tonne was published.
+- Octavia Carbon's Project Hummingbird in Kenya targets about 1,000 tonnes a year by end-2026. No independent figure for actual removal was found.
+
 ## Run it
 
 ```bash
